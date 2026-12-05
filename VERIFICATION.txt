@@ -1,0 +1,1 @@
+Local verification of the cleaned workflow\nrows: 2000\ncolumns: 21\ndecision_tree_accuracy: 0.83\nknn_accuracy: 0.5\nmissing_after_cleaning: 0\n
